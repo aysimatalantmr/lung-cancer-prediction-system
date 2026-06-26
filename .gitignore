@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+db.sqlite3
+venv/
+.env
+.ipynb_checkpoints/
+
+# TensorFlow / ML
+*.h5
+*.keras
+*.pkl
